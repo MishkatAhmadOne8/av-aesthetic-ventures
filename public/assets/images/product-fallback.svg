@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="AV Product Image Placeholder">
+  <rect width="600" height="600" fill="#F7F7F8"/>
+  <rect x="210" y="190" width="180" height="180" rx="28" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="6"/>
+  <path d="M255 320L280 245H295L320 320H305L299 302H276L270 320H255ZM280 290H295L287.5 264L280 290Z" fill="#111111"/>
+  <path d="M312 245H327L342 298L357 245H372L348 320H336L312 245Z" fill="#FF6B35"/>
+  <text x="300" y="425" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="2" fill="#6B7280">AV — AESTHETIC VENTURES</text>
+</svg>

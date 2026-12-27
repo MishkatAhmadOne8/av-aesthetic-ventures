@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#F7F7F8"/>
+  <circle cx="480" cy="120" r="140" fill="#FF6B35" opacity="0.08"/>
+  <circle cx="120" cy="480" r="120" fill="#111111" opacity="0.04"/>
+  <rect x="180" y="170" width="240" height="150" rx="14" fill="#FFFFFF" stroke="#111111" stroke-width="10"/>
+            <rect x="150" y="325" width="300" height="18" rx="9" fill="#111111"/>
+            <circle cx="300" cy="245" r="24" fill="#FF6B35"/>
+  <text x="300" y="455" text-anchor="middle" font-family="Poppins, Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="2" fill="#FF6B35">COMPUTER ACCESSORIES</text>
+  <text x="300" y="485" text-anchor="middle" font-family="Poppins, Inter, sans-serif" font-size="20" font-weight="700" fill="#111111">AV Glide Precision Wireless Mous</text>
+  <text x="300" y="520" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" letter-spacing="1.5" fill="#6B7280">AV — AESTHETIC VENTURES</text>
+</svg>

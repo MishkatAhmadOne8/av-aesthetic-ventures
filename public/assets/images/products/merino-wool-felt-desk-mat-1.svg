@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#F7F7F8"/>
+  <circle cx="480" cy="120" r="140" fill="#FF6B35" opacity="0.08"/>
+  <circle cx="120" cy="480" r="120" fill="#111111" opacity="0.04"/>
+  <rect x="170" y="180" width="260" height="140" rx="16" fill="#FFFFFF" stroke="#111111" stroke-width="10"/>
+            <rect x="255" y="320" width="90" height="24" rx="4" fill="#111111"/>
+            <rect x="220" y="344" width="160" height="12" rx="6" fill="#FF6B35"/>
+  <text x="300" y="455" text-anchor="middle" font-family="Poppins, Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="2" fill="#FF6B35">DESK ESSENTIALS</text>
+  <text x="300" y="485" text-anchor="middle" font-family="Poppins, Inter, sans-serif" font-size="20" font-weight="700" fill="#111111">Merino Wool Felt Desk Mat (Large</text>
+  <text x="300" y="520" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" letter-spacing="1.5" fill="#6B7280">AV — AESTHETIC VENTURES</text>
+</svg>
