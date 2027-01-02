@@ -71,6 +71,7 @@ app.get('/health', (_req, res) => {
 // Static assets & persistent uploads
 app.use('/assets', express.static(path.join(env.ROOT_DIR, 'public', 'assets'), { maxAge: '7d' }));
 app.use('/uploads', express.static(env.UPLOAD_DIR, { maxAge: '7d' }));
+app.use(express.static(path.join(env.ROOT_DIR, 'public'), { index: false }));
 
 // API & Server-rendered SEO pages
 app.use('/api', apiRoutes);
